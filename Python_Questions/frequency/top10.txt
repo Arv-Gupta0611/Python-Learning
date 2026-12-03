@@ -1,0 +1,10 @@
+is : 2
+hello : 1
+world : 1
+lorem : 1
+ipsum : 1
+standard : 1
+dummy : 1
+or : 1
+placeholder : 1
+text : 1
