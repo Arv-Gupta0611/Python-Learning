@@ -1,4 +1,4 @@
-"# Python-Learning" 
+"# PythonDiaries" 
 # 🐍 Python Learning Journey
 
 Welcome to my Python Learning Journey!
